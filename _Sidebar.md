@@ -9,7 +9,7 @@
 ***
 **Basics**
 ***
-**Tutorials**
+**Tutorials**\
 [Basic Tutorials](./basic-tutorials)
 ***
 **Open Source Projects**
