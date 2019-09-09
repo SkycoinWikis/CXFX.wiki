@@ -5,6 +5,7 @@
 
 ### Table of Contents
 
+* [Controls in the Tutorials](#controls-in-the-tutorials)
 * [make 0_colored_quad](#colored-quad)
 * [make 1_textured_quad](#textured-quad)
 * [make 2_text](#text)
@@ -17,6 +18,17 @@
 * [make 8_sound](#sound)
 * [make 9_button](#button)
 * [make 10_dialog](#dialog)
+
+## Controls in the tutorials
+
+```ctrl+(left/right)``` : Switch rendered model
+ 
+```up/down/left/right (or wasd) + mouse``` : Control the camera 
+
+```alt+enter``` : Toggle fullscreen 
+
+```escape``` : Exit 
+
 
 ## Colored Quad
 
