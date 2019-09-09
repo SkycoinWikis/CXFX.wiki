@@ -1,7 +1,7 @@
 [**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXFX**](./)
 ***
 
-**Roadmap**\
+[**Roadmap**](./roadmap)\
 **Changelog**
 ***
 **Get Started**\
