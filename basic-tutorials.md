@@ -10,7 +10,7 @@
 * [make 2_text](#text)
 * [make 3_perspective](#perspective)
 * [make 4_camera](#camera)
-* [make 5_batch](#batch
+* [make 5_batch](#batch)
 * [make 6_model (WIP skyminer)](#model-skyminer)
 * [make 6_model (WIP pbr)](#model-pbr)
 * [make 7_menu](#menu)
