@@ -2,7 +2,8 @@
 ***
 
 [**Roadmap**](./roadmap)\
-**Changelog**
+**Changelog**\
+[**How to contribute**](./how-to-contribute)
 ***
 **Get Started**\
 [Installation](./installation)
