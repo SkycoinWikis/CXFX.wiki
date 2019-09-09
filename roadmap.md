@@ -1,0 +1,100 @@
+![CXFX](../../Images/blob/master/headers/cxfx.png?raw=true)
+[**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXFX**](./) » **ROADMAP**
+
+# Roadmap
+
+Well this is actually not a roadmap, but something similar:
+
+#### Wip :
+
+- [ ] math:
+  - [ ] matrix
+    - [x] basic matrix operations
+  - [ ] vector
+  - [ ] quaternion
+  - [ ] spline
+- [ ] graphics:
+  - [ ] textures:
+    - [ ] texture 2d
+      - [x] generate mipmaps
+      - [ ] load mipmaps
+    - [ ] texture cube 
+      - [x] generate mipmaps
+      - [ ] load mipmaps
+    - [ ] texture array
+    - [ ] texture 3d
+    - [ ] texture compression
+    - [ ] srgb
+  - [ ] shaders:
+    - [x] shader permutations
+    - [ ] shader hot reload
+    - [ ] shader reflection (parse glsl and extract uniforms)
+    - [ ] shader uniform binding in gui
+  - [ ] rendering:
+    - [ ] physically based renderer
+      - [x] kronos implementation
+        - [ ] debug
+      - [ ] diffuse irradiance
+      - [ ] specular irradiance
+      - [ ] hdr maps
+      - [ ] custom brdf
+      - [ ] realtime cubemap
+    - [x] normal map
+    - [x] emmissive map
+    - [ ] occlusion map
+    - [ ] output scene depth in a texture
+    - [ ] multiple render targets
+    - [ ] order independent transparency
+    - [ ] particles
+    - [ ] anti aliasing
+    - [ ] atmospheric scattering
+  - [ ] terrain
+- [ ] audio:
+  - [x] wav 8bps/16bps
+  - [ ] wav f32/f64
+  - [ ] 3d audio
+  - [ ] audio streaming:
+  - [ ] compressed audio
+- [ ] phycics:
+  - [ ] collision/intersection/response
+    - [ ] ellipsoid/triangle
+    - [ ] ellipsoid/ellipsoid 
+    - [ ] ray/ellipsoid
+    - [ ] ray/OBB
+    - [ ] ray/AABB
+  - [ ] gravity
+  - [ ] torque
+- [ ] cameras:
+  - [x] free camera
+  - [ ] first person camera
+  - [ ] third person camera
+  - [ ] smooth motions
+  - [ ] cinematic camera
+- [ ] gltf support (loader/renderer/exporter):
+  - [x] flat mesh
+  - [x] textured mesh
+  - [x] hierarchical mesh
+  - [x] pbr materials
+  - [ ] skinning
+  - [ ] animations
+  - [ ] cameras
+  - [ ] lights
+  - [ ] exporter
+- [ ] 2d gui toolkit:
+  - [x] game screens
+  - [x] label
+  - [x] picture
+  - [x] scrollbar
+  - [x] list
+  - [ ] json serialization
+- [ ] application:
+  - [x] resize events
+  - [x] toggle fullscreen
+  - [ ] cli
+  - [ ] mobile:
+    - [ ] virtual keyboard
+    - [ ] ios
+    - [ ] android
+- [ ] skycoin:
+  - [ ] cxo
+  - [ ] blockchain
