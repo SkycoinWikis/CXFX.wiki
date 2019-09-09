@@ -14,7 +14,7 @@ CXFX is a 3D Game Engine, that will deliver all the things needed to develop a G
 
 <a id="get-started"> <img  src="../../Images/blob/master/banners/getting-started.png?raw=true" alt="Get Started"> </a>
 
-* [Installation of CXO](./installation)
+* [Installation of CX](./installation)
 
 <a id="basics"> <img  src="../../Images/blob/master/banners/basics.png?raw=true" alt="Basics"> </a>
 
