@@ -17,7 +17,7 @@ If you want to help here is [How to contribute](./how-to-contribute).
 
 <a id="get-started"> <img  src="../../Images/blob/master/banners/getting-started.png?raw=true" alt="Get Started"> </a>
 
-* [Installation of CX](./installation)
+* [Installation of CXFX](./installation)
 
 <a id="basics"> <img  src="../../Images/blob/master/banners/basics.png?raw=true" alt="Basics"> </a>
 
@@ -25,7 +25,7 @@ If you want to help here is [How to contribute](./how-to-contribute).
 
 <a id="tutorials"> <img  src="../../Images/blob/master/banners/tutorials.png?raw=true" alt="Tutorials"> </a>
 
-> Here we will link all known links that use CXO in the future
+> Here we will link all known links that use CXFX in the future
 
 * [Basic Tutorials](./basic-tutorials)
 
