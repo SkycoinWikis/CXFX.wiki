@@ -6,7 +6,7 @@
 CXFX is a 3D Game Engine, that will deliver all the things needed to develop a Game of your choice.
 What will be possible and what already is you can see on the [Roadmap](./roadmap).
 
-[Github Repository](https://github.com/skycoin/cxfx)
+[Github Repository](https://github.com/SkycoinProject/cxfx)
 
 If you want to help here is [How to contribute](./how-to-contribute).
 
@@ -40,7 +40,7 @@ If you want to help here is [How to contribute](./how-to-contribute).
 
 ### Github
 
-* [CXFX Development Repository](https://github.com/skycoin/cxfx/blob/develop/README.md)
+* [CXFX Development Repository](https://github.com/SkycoinProject/cxfx/blob/develop/README.md)
 
 ### Telegram
 
