@@ -39,7 +39,7 @@ If you want to help here is [How to contribute](./how-to-contribute).
 
 <a id="open-source-projects"> <img  src="../../Images/blob/master/banners/open-source-projects.png?raw=true" alt="Open Source Projects"> </a>
 
-> Here we will link all to us known Open-Source-Projects that use CXFX
+[Skylight](https://github.com/SkycoinProject/cxfx/tree/master/games/skylight)
 
 
 <a id="social-networks"> <img  src="../../Images/blob/master/banners/social-networks.png?raw=true" alt="Social Networks"> </a>
