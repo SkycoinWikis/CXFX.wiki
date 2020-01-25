@@ -1,3 +1,4 @@
+![Skycoin-Logo](../../Images/blob/master/Skycoin-Cloud-BB-Horizontal.png?raw=true)
 [**HOME**](../../SkycoinProject/wiki) » [**CX**](../../CX/wiki) » [**CXFX**](./)
 ***
 [**Github-Repository**](https://github.com/SkycoinProject/cxfx)\
