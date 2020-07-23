@@ -3,24 +3,39 @@
 
 # Installation
 
-1. Install patched cx (cxfx temporarly relies on unpublished cx modifications, this will be fixed in the future):
-
-```shell
-mkdir -p ~/go/src/github.com/skycoin/
-cd ~/go/src/github.com/skycoin/
-git clone https://github.com/asahi3g/cx/
-cd cx
-git checkout develop_cxfx
-make build
+##### Install cx
+```
+mkdir -p ~/go/src/github.com/SkycoinProject/
+cd ~/go/src/github.com/SkycoinProject/
+git clone https://github.com/SkycoinProject/cx
+cd ~/go/src/github.com/SkycoinProject/cx
+git checkout develop
 ```
 
-2. Install cxfx :
+##### Install cxfx :
+```
+mkdir -p ~/go/src/github.com/SkycoinProject/
+cd ~/go/src/github.com/SkycoinProject/
+git clone https://github.com/SkycoinProject/cxfx
+```
 
-```shell
-mkdir -p ~/go/src/github.com/skycoin/
-cd ~/go/src/github.com/skycoin/
-git clone https://github.com/skycoin/cxfx
-cd cxfx/tutorials
-make 6_model
+##### Run cxfx on desktop :
+```
+cd ~/go/src/github.com/SkycoinProject/cxfx
+make tuto0
+...
+make tuto7
+...
+make skylight
+```
+
+##### Run cxfx on android :
+```
+cd ~/go/src/github.com/SkycoinProject/cxfx
+make tuto0 TARGET=android
+...
+make tuto7 TARGET=android
+...
+make skylight TARGET=android
 ```
 
