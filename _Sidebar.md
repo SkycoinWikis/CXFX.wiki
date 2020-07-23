@@ -21,6 +21,8 @@
 **Open Source Projects**
 ***
 [**Social Networks**](./#social-networks)
+***
+![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https://github.com/SkycoinWikis/CXFX/wiki)
 
 [build-status-branch-develop]: https://travis-ci.com/SkycoinProject/cxfx.svg?branch=develop
 [build-status-url-develop]: https://travis-ci.com/SkycoinProject/cxfx
